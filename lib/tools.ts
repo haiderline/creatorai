@@ -48,7 +48,7 @@ export const tools: Tool[] = [
       { q: "Does it generate the video itself?", a: "No. It writes the prompt. You paste it into the video tool of your choice." },
       { q: "Are my prompts stored anywhere?", a: "Your history is saved only in your own browser using local storage. We never receive it, and you can clear it at any time." },
     ],
-    related: ["how-to-write-ai-video-prompts", "text-to-video-vs-image-to-video", "a-repeatable-ai-video-prompt-testing-workflow", "plan-multi-shot-ai-video-sequences"],
+    related: ["how-to-write-ai-video-prompts", "text-to-video-vs-image-to-video", "a-repeatable-ai-video-prompt-testing-workflow", "plan-multi-shot-ai-video-sequences", "consistent-characters-and-scenes-ai-video", "extract-ai-video-prompt-from-video", "sora-prompt-guide-examples"],
   },
   {
     slug: "image-to-video-prompt-generator",
@@ -80,7 +80,7 @@ export const tools: Tool[] = [
       { q: "Which camera movement is safest for image-to-video?", a: "A slow push-in, a slow pull-back or a gentle parallax move usually keeps the original image intact." },
       { q: "Can I use this for product photos?", a: "Yes. Choose Subtle motion, a slow orbit or push-in, and add light flicker or floating particles for a premium feel." },
     ],
-    related: ["text-to-video-vs-image-to-video", "how-to-write-ai-video-prompts", "ai-product-video-prompts-that-show-material-and-detail", "plan-multi-shot-ai-video-sequences"],
+    related: ["text-to-video-vs-image-to-video", "how-to-write-ai-video-prompts", "ai-product-video-prompts-that-show-material-and-detail", "plan-multi-shot-ai-video-sequences", "consistent-characters-and-scenes-ai-video", "photo-to-video-ai-prompts-examples"],
   },
   {
     slug: "cinematic-camera-movement-generator",
@@ -144,7 +144,7 @@ export const tools: Tool[] = [
       { q: "Does this copy any studio or franchise style?", a: "No. The styles are general animation techniques. Avoid naming protected characters or brands in prompts." },
       { q: "What duration works best for animation?", a: "Three to eight seconds. Short clips keep motion and design cleaner." },
     ],
-    related: ["how-to-write-ai-video-prompts", "text-to-video-vs-image-to-video"],
+    related: ["how-to-write-ai-video-prompts", "text-to-video-vs-image-to-video", "ai-animation-ideas-and-prompts"],
   },
   {
     slug: "ai-video-negative-prompt-generator",
