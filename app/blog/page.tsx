@@ -7,7 +7,7 @@ import { AdSlot } from "@/components/AdSlot";
 export const metadata = pageMeta({
   path: "/blog/",
   title: "AI Video Prompt Guides and Tutorials",
-  description: "Practical guides on writing AI video prompts, camera movement terms, and choosing between text-to-video and image-to-video.",
+  description: "In-depth AI video prompt tutorials covering character consistency, Sora prompting, image-to-video, animation ideas, reverse prompting and camera movement.",
 });
 
 export default function BlogIndex() {
