@@ -16,6 +16,7 @@ export const metadata: Metadata = {
 },
 other: {
   "google-adsense-account": "ca-pub-4992884493604885",
+  "msvalidate.01": "295A419F6A20AC97C9A0B10B3CAEA5EE",
 },
 };
 export const viewport: Viewport = { themeColor: "#060a18", width: "device-width", initialScale: 1 };
